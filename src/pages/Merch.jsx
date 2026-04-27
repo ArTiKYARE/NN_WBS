@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ShoppingBag, Shirt, Disc, Poster, ExternalLink } from 'lucide-react'
+import { ShoppingBag, Shirt, Disc, Image as ImageIcon, ExternalLink } from 'lucide-react'
 
 const Merch = () => {
   const products = [
@@ -29,7 +29,7 @@ const Merch = () => {
       category: 'Постеры',
       price: 800,
       image: 'from-accent-purple to-neon-red',
-      icon: Poster,
+      icon: ImageIcon,
       sizes: null,
       description: 'Глянцевая бумага 200 г/м². Размер 42x59 см.'
     },

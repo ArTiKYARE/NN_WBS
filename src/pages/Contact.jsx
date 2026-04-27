@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Mail, Phone, MapPin, Send, Instagram, Youtube, Music, Spotify } from 'lucide-react'
+import { Mail, Phone, MapPin, Send, Instagram, Youtube, Music } from 'lucide-react'
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -29,7 +29,7 @@ const Contact = () => {
     { name: 'VK', icon: Music, url: '#', label: 'ВКонтакте' },
     { name: 'Telegram', icon: Send, url: '#', label: 'Telegram' },
     { name: 'YouTube', icon: Youtube, url: '#', label: 'YouTube' },
-    { name: 'Spotify', icon: Spotify, url: '#', label: 'Spotify' }
+    { name: 'Instagram', icon: Instagram, url: '#', label: 'Instagram' }
   ]
 
   const contacts = [
